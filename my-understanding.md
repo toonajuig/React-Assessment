@@ -10,4 +10,7 @@
    ทำ Routes เป็นกล่องที่รวม Route ทั้งหมดไว้ จะเลือก Route ที่
    ทำ Route กำหนดว่า pathไหน แสดง component อะไร
 
-5.
+5. มาดูหน้าHome ว่ามีอะไรบ้าง
+   สร้างโครเปล่า UserSection.jsx กับ AdminSection.jsx ไว้
+   สร้าง state ชื่อ activeSection ค่าเริ่มต้นคือ "user"
+   สร้างปุ่ม on click ให้เมื่อคลิกแล้วจะเรียกใช้ activeSection ซึ่งมี 2 section user กับ admin โดยใส่ condition การเรียกไว้
