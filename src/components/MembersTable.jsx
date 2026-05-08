@@ -2,7 +2,7 @@ function MembersTable({ members, showActions, onDelete }) {
   return (
     <div className="rounded-lg shadow-sm overflow-hidden border border-slate-200">
       <table className="w-full text-sm text-left">
-        <thead className="bg-slate-100 text-slate-600 uppercase text-xs">
+        <thead className="bg-slate-100 text-slate-700 uppercase text-xs">
           <tr>
             <th className="px-6 py-3">Name</th>
             <th className="px-6 py-3">Last Name</th>
@@ -16,9 +16,9 @@ function MembersTable({ members, showActions, onDelete }) {
               key={member.id}
               className="border-t border-slate-100 even:bg-slate-50 hover:bg-indigo-50"
             >
-              <td className="px-6 py-3 text-slate-700">{member.name}</td>
-              <td className="px-6 py-3 text-slate-700">{member.lastName}</td>
-              <td className="px-6 py-3 text-slate-700">{member.position}</td>
+              <td className="px-6 py-3 text-slate-900">{member.name}</td>
+              <td className="px-6 py-3 text-slate-900">{member.lastName}</td>
+              <td className="px-6 py-3 text-slate-900">{member.position}</td>
               {showActions && (
                 <td className="px-6 py-3">
                   <button

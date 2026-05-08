@@ -23,3 +23,15 @@
    -onDelete ถ้าลบจะให้ใครจัดการ
 
 7. ไปทำตัว UserSection ต่อโดยใช้ Use Effect ในการ fetch api จากโจทย์มา
+
+8. มาทำ AdminSection ต่อ คล้ายๆ UserSection ที่ทำมา แต่ครั้งนี้ต้องมีฟอร์มเพิ่ม
+   ต้องมี state เก็บค่า input 3 ตัว name lastName position
+   พิมพ์อะไรลงไปก็ไหลเข้า state ตัวนั้นเลย
+   เขียน handleSave ไว้ พอกด save ก็ส่ง POST ไป api เพิ่มคนใหม่ แล้วก็เคลียร์ฟอร์มให้ว่าง
+   handleDelete ส่ง method DELETE ลบจาก api ตาม id ที่ส่งมา
+   ส่วนตารางก็ใช้ MembersTable เดิมที่ทำไว้ แค่ส่ง showActions={true} เข้าไป
+   ปุ่ม Delete โผล่มาเอง ไม่ต้องเขียนซ้ำ ดีตรงนี้แหละที่ทำ component ให้ reuse ได้
+
+9. ทำ OwnerPage ใส่ข้อมูลส่วนตัวเข้าไป
+   หัวข้อเอาแบบ "38 Thirawat (Toon) - JSD12" ตามต้นฉบับ
+   รูปโปรไฟล์ดึง url รูปหมาจาก unsplash มาใช้

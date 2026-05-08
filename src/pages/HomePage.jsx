@@ -7,7 +7,7 @@ function HomePage() {
 
   return (
     <main className="max-w-4xl mx-auto px-6 py-12">
-      <h1 className="text-4xl font-bold tracking-tight text-slate-800 text-center mb-10">
+      <h1 className="text-4xl font-bold tracking-tight text-slate-900 text-center mb-10">
         Generation Thailand<br />React - Assessment
       </h1>
 
@@ -17,7 +17,7 @@ function HomePage() {
           className={
             activeSection === 'user'
               ? 'px-6 py-2 rounded-full font-semibold bg-indigo-600 text-white shadow-sm'
-              : 'px-6 py-2 rounded-full font-medium border border-slate-300 text-slate-600 hover:border-indigo-400 hover:text-indigo-500'
+              : 'px-6 py-2 rounded-full font-medium border border-slate-300 text-slate-700 hover:border-indigo-400 hover:text-indigo-500'
           }
         >
           User Home Section
@@ -27,7 +27,7 @@ function HomePage() {
           className={
             activeSection === 'admin'
               ? 'px-6 py-2 rounded-full font-semibold bg-indigo-600 text-white shadow-sm'
-              : 'px-6 py-2 rounded-full font-medium border border-slate-300 text-slate-600 hover:border-indigo-400 hover:text-indigo-500'
+              : 'px-6 py-2 rounded-full font-medium border border-slate-300 text-slate-700 hover:border-indigo-400 hover:text-indigo-500'
           }
         >
           Admin Home Section

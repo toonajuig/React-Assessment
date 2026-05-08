@@ -17,7 +17,7 @@ function UserSection() {
   }, []);
 
   if (loading) {
-    return <p className="text-center text-slate-400 mt-8">Loading...</p>;
+    return <p className="text-center text-slate-500 mt-8">Loading...</p>;
   }
 
   return (

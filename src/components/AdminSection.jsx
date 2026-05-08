@@ -43,12 +43,12 @@ function AdminSection() {
   }
 
   if (loading) {
-    return <p className="text-center text-slate-400 mt-8">Loading...</p>;
+    return <p className="text-center text-slate-500 mt-8">Loading...</p>;
   }
 
   return (
     <div>
-      <h2 className="text-lg font-semibold text-slate-700 mb-4">
+      <h2 className="text-lg font-semibold text-slate-800 mb-4">
         Create User Here
       </h2>
 

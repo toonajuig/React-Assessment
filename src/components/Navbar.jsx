@@ -10,7 +10,7 @@ function Navbar() {
           className={({ isActive }) =>
             isActive
               ? 'font-semibold text-indigo-600'
-              : 'font-medium text-slate-600 hover:text-indigo-500'
+              : 'font-medium text-slate-700 hover:text-indigo-500'
           }
         >
           Home
@@ -20,7 +20,7 @@ function Navbar() {
           className={({ isActive }) =>
             isActive
               ? 'font-semibold text-indigo-600'
-              : 'font-medium text-slate-600 hover:text-indigo-500'
+              : 'font-medium text-slate-700 hover:text-indigo-500'
           }
         >
           Owner
